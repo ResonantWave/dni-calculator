@@ -1,6 +1,1 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <color name="colorPrimary">#fbe9e7</color>
-    <color name="colorPrimaryDark">#c6b7b5</color>
-    <color name="colorAccent">#ffffff</color>
-</resources>
+<resources><color name="canvas">#FFF8F5</color></resources>
