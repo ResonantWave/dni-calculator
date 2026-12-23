@@ -1,6 +1,10 @@
 # Historial de cambios
 
-## 3.0 (4) — Pendiente de publicación
+## 3.0.1 (5)
+
+Se corrige un fallo que impedía abrir la aplicación al iniciar la versión optimizada.
+
+### Cambios de la versión 3.0 (4) incluidos en 3.0.1
 
 ### Novedades para Google Play
 
